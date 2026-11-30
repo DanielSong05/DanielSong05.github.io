@@ -1,0 +1,114 @@
+[
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "Trustworthy AI Lab, UCLA, with Prof. Guang Cheng. March 2025 to present.\nAn LLM agent that answers questions over clinical records by writing SQL has no built-in way to tell a user which of its answers to trust. I fine-tuned a small classifier (DistilBERT) to read the agent’s reasoning, code, and query results while it works and predict whether its final answer will be correct. When the calibrated confidence falls below a threshold set by the cost of a wrong answer, the system refuses the question, halts the run, or withholds the answer.\nWithholding low-confidence answers tripled the EHRSQL Reliability Score (from +0.08 to +0.24) and raised the accuracy of delivered answers from 54% to 69%, and halting runs that were headed for a wrong answer cut 13 to 28% of agent steps. I evaluated the method on five open- and closed-source agents. I’m the first author of the paper, which was accepted to the NeurIPS 2026 Workshop on Resource-Aware Agentic AI (RAAAI).\nRead the paper on arXiv"
+  },
+  {
+    "objectID": "research.html#confidence-estimation-for-clinical-text-to-sql-agents",
+    "href": "research.html#confidence-estimation-for-clinical-text-to-sql-agents",
+    "title": "Research",
+    "section": "",
+    "text": "Trustworthy AI Lab, UCLA, with Prof. Guang Cheng. March 2025 to present.\nAn LLM agent that answers questions over clinical records by writing SQL has no built-in way to tell a user which of its answers to trust. I fine-tuned a small classifier (DistilBERT) to read the agent’s reasoning, code, and query results while it works and predict whether its final answer will be correct. When the calibrated confidence falls below a threshold set by the cost of a wrong answer, the system refuses the question, halts the run, or withholds the answer.\nWithholding low-confidence answers tripled the EHRSQL Reliability Score (from +0.08 to +0.24) and raised the accuracy of delivered answers from 54% to 69%, and halting runs that were headed for a wrong answer cut 13 to 28% of agent steps. I evaluated the method on five open- and closed-source agents. I’m the first author of the paper, which was accepted to the NeurIPS 2026 Workshop on Resource-Aware Agentic AI (RAAAI).\nRead the paper on arXiv"
+  },
+  {
+    "objectID": "research.html#adversarial-robustness-of-llms-and-agents",
+    "href": "research.html#adversarial-robustness-of-llms-and-agents",
+    "title": "Research",
+    "section": "Adversarial robustness of LLMs and agents",
+    "text": "Adversarial robustness of LLMs and agents\nTrustworthy AI Lab, UCLA, with Prof. Guang Cheng.\nI built controlled benchmarks of attacks on LLMs and LLM agents. One covers multi-turn jailbreaks (Crescendo, MHJ, CoSafe), scored on success, severity, and cost. The other covers agent attacks that split a harmful goal into harmless-looking sub-tasks or pass it through the agent’s own tool outputs, and current defenses failed to detect these. I presented the agent benchmark at UCLA Undergraduate Research Week 2026."
+  },
+  {
+    "objectID": "research.html#baselines-and-evaluation-for-synthetic-patient-records",
+    "href": "research.html#baselines-and-evaluation-for-synthetic-patient-records",
+    "title": "Research",
+    "section": "Baselines and evaluation for synthetic patient records",
+    "text": "Baselines and evaluation for synthetic patient records\nConnected Social AI Lab, University of South Florida, with Prof. Seungbae Kim. May 2026 to present.\nThe lab is building a world model of electronic health records (EHRs): given a patient’s history and a changed treatment at a given time, it generates the distribution over the patient’s future states. I work on the baselines and the evaluation. I adapted state-of-the-art synthetic EHR generators to the 6,739-patient EHRSHOT cohort and evaluated each one on a common set of metrics, which sets the baselines the lab’s model has to beat.\nI also designed that metric suite. It covers fidelity, structure, privacy, and detectability, and scores each against a band bootstrapped from real data. One finding from it is that marginal fidelity alone can’t separate a generator with no structure from real data."
+  },
+  {
+    "objectID": "research.html#quantitative-assessment-of-ataxia",
+    "href": "research.html#quantitative-assessment-of-ataxia",
+    "title": "Research",
+    "section": "Quantitative assessment of ataxia",
+    "text": "Quantitative assessment of ataxia\nAtaxiaV Research Group, Voice of Calling NPO. June 2021 to present.\nCerebellar ataxia is a movement disorder that clinicians rate in person using the Scale for the Assessment and Rating of Ataxia (SARA). Our group builds tools that take those measurements from consumer devices.\n\nAtaxiaV is a cloud-based quantitative assessment and treatment system for ataxia. We presented it at ICAR 2022, and it won the 2022 Congressional App Challenge in California’s 36th district.\nSARA-Q digitizes the upper-limb SARA tasks on a touchscreen and scores motor coordination from the drawn trajectories. We presented it at ICAR 2024, and it was a top-five finalist for the MIT Solve Amgen Prize.\nCeMoQu, which I lead, is a web platform that turns SARA tasks (nose-finger, finger chase, sitting, speech) into camera- and audio-based tests a patient can repeat at home. I was first author on its ICEAS 2026 abstract."
+  },
+  {
+    "objectID": "research.html#publications",
+    "href": "research.html#publications",
+    "title": "Research",
+    "section": "Publications",
+    "text": "Publications\n\nWorkshop papers\nMincheol Daniel Song, Joshua Ward, Jake Jung, and Guang Cheng. Trajectory-Derived Confidence for Reliable, Resource-Aware Clinical Text-to-SQL Agents. NeurIPS 2026 Workshop on Resource-Aware Agentic AI (RAAAI). arXiv:2610.04156\n\n\nConference abstracts\nMincheol Song, Ethan Lee, Jung-Jae Yoon, Aidan Han, Joey Kim, Seoyoon Hong, and Chuyeon Lee. CeMoQu: A Multimodal Platform for Accessible and Quantitative Assessment of Ataxia. International Conference on Energy, Aquatech and Sustainability (ICEAS 2026), Seoul, Republic of Korea. Abstract, p. 91\nChuyeon Lee, Mincheol Song, Joey Kim, Hyunmyung Jang, Alex Lee, Eric Lee, and Jaeshin Kim. Development of SARA-Q: An Automated Assessment System Based on SARA for Enhanced Precision in Evaluating Motor Coordination. Poster, International Congress for Ataxia Research (ICAR 2024), London, UK. Abstract, p. 141\nChuyeon Lee, Jiyoung Rhee, Heriel Ayo, Sean Kim, Nathan Kang, Eva Choi, Taeyeon Paik, Serena Nam, Roy Park, Yunju Song, and Mincheol Song. A Case Study of the Future of Tanzania Project by Voice of Calling NPO and E3Empower Africa. Oral presentation, 14th International Conference on Appropriate Technology (ICAT 2023), Seoul, Republic of Korea. Abstract, p. 54\nDonggun Kwak, Mincheol Song, Hemosoo Woo, and Chuyeon Lee. AtaxiaV: A 3D-Environment Based System that Provides Quantitative Diagnosis and Treatment for Patients with Ataxia. Poster, International Congress for Ataxia Research (ICAR 2022), Dallas, TX. Abstract, p. 261\nJaden Chung, Mincheol Song, Hannah Moon, Samuel Nam, and Hemosoo Woo. neBook: Two-sided Service Audio Ebook Platform. 12th International Conference on Appropriate Technology (ICAT 2021), Republic of Korea. Abstract, p. 114"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Mincheol Daniel Song",
+    "section": "",
+    "text": "I’m a senior at UCLA studying Statistics & Data Science, graduating in June 2027. My research is about making AI agents reliable in settings where mistakes are costly and data is scarce, mostly in healthcare. I work on agents that reason over structured data, decide what evidence to gather, and hold back an answer when they aren’t confident in it, and on synthetic data for testing those systems on rare cases.\nAt UCLA I work in the Trustworthy AI Lab with Prof. Guang Cheng, where I first-authored a NeurIPS 2026 workshop paper on confidence estimation for LLM agents that query clinical records. Since May 2026 I’ve also been a researcher in the Connected Social AI Lab at the University of South Florida with Prof. Seungbae Kim, building baselines and evaluation metrics for synthetic patient records. More on both is on the research page.\nIn 2019 I co-founded Voice of Calling, a nonprofit that expands access to computer science education, and I now lead its research group on tools for assessing ataxia, a rare movement disorder. That work took me to the 2024 Concordia Annual Summit in New York, where I spoke as an MIT Solve Amgen Prize finalist."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Mincheol Daniel Song",
+    "section": "Education",
+    "text": "Education\nUniversity of California, Los Angeles, 2023 to 2027\nB.S. in Statistics & Data Science, expected June 2027\nCoursework: Machine Learning & Data Mining, Regression Analysis, Optimization for Statistics, Computational Statistics, Mathematical Statistics"
+  },
+  {
+    "objectID": "index.html#experience",
+    "href": "index.html#experience",
+    "title": "Mincheol Daniel Song",
+    "section": "Experience",
+    "text": "Experience\nTrustworthy AI Lab, UCLA, March 2025 to present\nUndergraduate Researcher, advised by Prof. Guang Cheng\nConnected Social AI Lab, University of South Florida, May 2026 to present\nUndergraduate Researcher, advised by Prof. Seungbae Kim\nAtaxiaV Research Group, Voice of Calling NPO, June 2021 to present\nResearcher\nVoice of Calling NPO, May 2019 to present\nCo-Founder and President (2019 to 2023), Chief Research Officer (2024 to present)"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "Download CV (PDF) One-page resume (PDF)"
+  },
+  {
+    "objectID": "leadership.html",
+    "href": "leadership.html",
+    "title": "Speaking & Leadership",
+    "section": "",
+    "text": "In September 2024 I spoke at the Concordia Annual Summit in New York, where I presented SARA-Q as one of five finalists for MIT Solve’s Amgen Prize. SARA-Q is our research group’s touchscreen tool for scoring motor coordination in people with ataxia, and the research page describes it.\n\n  \n    \n    \n  \n  \n    \n      \n      At the 2024 Concordia Annual Summit in New York.\n    \n    \n      \n      On stage during the MIT Solve Amgen Prize session.\n    \n  \n  \n    \n    Previous photo\n  \n  \n    \n    Next photo\n  \n\nMy Concordia speaker profile · SARA-Q on MIT Solve"
+  },
+  {
+    "objectID": "leadership.html#concordia-annual-summit-2024",
+    "href": "leadership.html#concordia-annual-summit-2024",
+    "title": "Speaking & Leadership",
+    "section": "",
+    "text": "In September 2024 I spoke at the Concordia Annual Summit in New York, where I presented SARA-Q as one of five finalists for MIT Solve’s Amgen Prize. SARA-Q is our research group’s touchscreen tool for scoring motor coordination in people with ataxia, and the research page describes it.\n\n  \n    \n    \n  \n  \n    \n      \n      At the 2024 Concordia Annual Summit in New York.\n    \n    \n      \n      On stage during the MIT Solve Amgen Prize session.\n    \n  \n  \n    \n    Previous photo\n  \n  \n    \n    Next photo\n  \n\nMy Concordia speaker profile · SARA-Q on MIT Solve"
+  },
+  {
+    "objectID": "leadership.html#other-talks-and-posters",
+    "href": "leadership.html#other-talks-and-posters",
+    "title": "Speaking & Leadership",
+    "section": "Other talks and posters",
+    "text": "Other talks and posters\nMy first-author paper on confidence estimation for clinical text-to-SQL agents will be presented as a poster at the NeurIPS 2026 Workshop on Resource-Aware Agentic AI (RAAAI) on December 13, 2026.\nI presented AtaxiaV at the International Congress for Ataxia Research (ICAR 2022) in Dallas and CeMoQu at ICEAS 2026 in Seoul, where I joined virtually. At UCLA I presented my benchmark of attacks on LLM agents at Undergraduate Research Week 2026."
+  },
+  {
+    "objectID": "leadership.html#voice-of-calling-npo",
+    "href": "leadership.html#voice-of-calling-npo",
+    "title": "Speaking & Leadership",
+    "section": "Voice of Calling NPO",
+    "text": "Voice of Calling NPO\nCo-Founder and President, May 2019 to August 2023. Chief Research Officer, August 2024 to present.\nIn 2019 I co-founded Voice of Calling, a 501(c)(3) nonprofit that expands access to computer science education. It started with about 10 students and has grown to more than 180 members across the US and Korea, with programs in Tanzania and Rwanda. So far it has raised over $51,000 and reached 11,930 students through 6,595 sessions.\nAs president I planned and ran the organization’s meetings and initiatives, including the launch of its core programs (Coding Class, Voice of Dream camp, Showdown, Future of Tanzania), and I built the leadership structure that runs it across schools and countries. Since 2024 I’ve been Chief Research Officer, which means I oversee its research projects, chiefly the AtaxiaV group, from study design through conference submission."
+  },
+  {
+    "objectID": "leadership.html#cair-collective-ucla",
+    "href": "leadership.html#cair-collective-ucla",
+    "title": "Speaking & Leadership",
+    "section": "CAIR Collective, UCLA",
+    "text": "CAIR Collective, UCLA\nFounding Director of External Projects, August 2025 to January 2026.\nThe CAIR (Clinical AI Research) Collective is a student community at UCLA that builds AI and machine learning solutions to healthcare problems. I built the club’s first cohort and secured its first external client projects, including one with The Lundquist Institute."
+  },
+  {
+    "objectID": "leadership.html#awards",
+    "href": "leadership.html#awards",
+    "title": "Speaking & Leadership",
+    "section": "Awards",
+    "text": "Awards\n\n2024: MIT Solve, The Amgen Prize, Top 5 Finalist, for SARA-Q\n2022: Congressional App Challenge, Winner, CA-36, for AtaxiaV, with Hemosoo Woo\n2022: Lockheed Martin Code Quest, 1st place, Novice Division\n2021: International SMART Appropriate Technology Award, ICAT 2021"
+  }
+]
