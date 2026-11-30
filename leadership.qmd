@@ -16,12 +16,10 @@ In September 2024 I spoke at the Concordia Annual Summit in New York, where I pr
   </div>
   <div class="carousel-inner">
     <div class="carousel-item active">
-      <img src="images/concordia-group.jpg" alt="Five people in business attire standing side by side in front of a dark blue Concordia backdrop.">
-      <p class="photo-caption">At the 2024 Concordia Annual Summit in New York.</p>
+      <img src="images/concordia-podium.jpg" alt="Daniel giving his presentation at a white podium marked Concordia Annual Summit, New York.">
     </div>
     <div class="carousel-item">
-      <img src="images/concordia.jpg" alt="A group of people standing on a stage in front of a dark blue backdrop with Amgen, Solve, and Concordia logos, next to a speaker at a podium.">
-      <p class="photo-caption">On stage during the MIT Solve Amgen Prize session.</p>
+      <img src="images/concordia-stage.jpg" alt="Daniel standing in a row with the other Amgen Prize finalists, organizers, and panelists on the Concordia stage.">
     </div>
   </div>
   <button class="carousel-control-prev" type="button" data-bs-target="#concordia-photos" data-bs-slide="prev">

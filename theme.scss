@@ -24,6 +24,7 @@ $font-size-root: 17px;
   background: #0d1430;
   border-radius: 6px;
   overflow: hidden;
+  padding-bottom: 2.2rem; // dark strip that holds the slide dots
 
   img {
     display: block;
@@ -32,16 +33,19 @@ $font-size-root: 17px;
     object-fit: contain;
   }
 
-  .photo-caption {
-    margin: 0;
-    padding: 0.6rem 1rem 2.2rem;
-    color: #fff;
-    font-size: 0.9rem;
-    text-align: center;
+  // Dark disc behind each arrow so it stays visible over light parts of a photo.
+  .carousel-control-prev-icon,
+  .carousel-control-next-icon {
+    width: 2.4rem;
+    height: 2.4rem;
+    background-color: rgba(13, 20, 48, 0.6);
+    background-size: 55%;
+    border-radius: 50%;
   }
 
   .carousel-control-prev,
   .carousel-control-next {
-    bottom: 3.5rem;
+    opacity: 0.9;
+    bottom: 2.2rem;
   }
 }
