@@ -1,0 +1,37 @@
+project:
+  type: website
+  resources:
+    - "files/*.pdf"
+
+website:
+  title: "Mincheol Daniel Song"
+  site-url: https://danielsong05.github.io
+  description: "Personal website of Mincheol Daniel Song, a Statistics & Data Science student at UCLA."
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: leadership.qmd
+        text: Speaking & Leadership
+      - href: cv.qmd
+        text: CV
+    right:
+      - icon: envelope
+        href: mailto:danielsong05@g.ucla.edu
+        aria-label: Email
+      - icon: linkedin
+        href: https://www.linkedin.com/in/mincheol-daniel-song/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/DanielSong05
+        aria-label: GitHub
+  page-footer:
+    left: "© 2026 Mincheol Daniel Song"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme: [cosmo, theme.scss]
+    toc: false

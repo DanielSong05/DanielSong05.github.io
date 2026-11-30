@@ -1,0 +1,10 @@
+---
+title: "CV"
+---
+
+[Download CV (PDF)](files/Mincheol_Daniel_Song_CV.pdf){.btn .btn-primary role="button"}
+[One-page resume (PDF)](files/Mincheol_Daniel_Song_Resume.pdf){.btn .btn-outline-primary role="button"}
+
+```{=html}
+<iframe class="cv-frame" src="files/Mincheol_Daniel_Song_CV.pdf" title="Curriculum vitae of Mincheol Daniel Song"></iframe>
+```

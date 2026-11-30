@@ -1,0 +1,47 @@
+/*-- scss:defaults --*/
+$primary: #2774ae; // UCLA blue
+$link-color: #1d5f93;
+$font-size-root: 17px;
+
+/*-- scss:rules --*/
+.meta {
+  color: $gray-600;
+  margin-top: -0.4rem;
+}
+
+.cv-frame {
+  width: 100%;
+  height: 85vh;
+  border: 1px solid $gray-300;
+  margin-top: 1rem;
+}
+
+// Photo slideshow: every slide gets the same frame so the page does not jump
+// when photos of different shapes swap in.
+.photo-carousel {
+  max-width: 720px;
+  margin: 1.25rem auto 1.5rem;
+  background: #0d1430;
+  border-radius: 6px;
+  overflow: hidden;
+
+  img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: contain;
+  }
+
+  .photo-caption {
+    margin: 0;
+    padding: 0.6rem 1rem 2.2rem;
+    color: #fff;
+    font-size: 0.9rem;
+    text-align: center;
+  }
+
+  .carousel-control-prev,
+  .carousel-control-next {
+    bottom: 3.5rem;
+  }
+}

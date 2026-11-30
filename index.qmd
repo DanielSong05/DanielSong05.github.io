@@ -1,0 +1,50 @@
+---
+title: "Mincheol Daniel Song"
+subtitle: "Statistics & Data Science, UCLA"
+image: images/profile.jpg
+image-alt: "Mincheol Daniel Song standing under a brick archway at UCLA"
+about:
+  template: trestles
+  image-shape: round
+  image-width: 15em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:danielsong05@g.ucla.edu
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/mincheol-daniel-song/
+    - icon: github
+      text: GitHub
+      href: https://github.com/DanielSong05
+    - icon: file-earmark-text
+      text: CV
+      href: cv.qmd
+---
+
+I'm a senior at UCLA studying Statistics & Data Science, graduating in June 2027. My research is about making AI agents reliable in settings where mistakes are costly and data is scarce, mostly in healthcare. I work on agents that reason over structured data, decide what evidence to gather, and hold back an answer when they aren't confident in it, and on synthetic data for testing those systems on rare cases.
+
+At UCLA I work in the [Trustworthy AI Lab](https://people.stat.ucla.edu/guangcheng/) with Prof. Guang Cheng, where I first-authored a [NeurIPS 2026 workshop paper](https://arxiv.org/abs/2610.04156) on confidence estimation for LLM agents that query clinical records. Since May 2026 I've also been a researcher in the [Connected Social AI Lab](https://sites.google.com/view/csailusf/home) at the University of South Florida with Prof. Seungbae Kim, building baselines and evaluation metrics for synthetic patient records. More on both is on the [research page](research.qmd).
+
+In 2019 I co-founded [Voice of Calling](https://voiceofcalling.org), a nonprofit that expands access to computer science education, and I now lead its research group on tools for assessing ataxia, a rare movement disorder. That work took me to the 2024 Concordia Annual Summit in New York, where I [spoke as an MIT Solve Amgen Prize finalist](leadership.qmd).
+
+## Education
+
+**University of California, Los Angeles**, 2023 to 2027\
+B.S. in Statistics & Data Science, expected June 2027
+
+Coursework: Machine Learning & Data Mining, Regression Analysis, Optimization for Statistics, Computational Statistics, Mathematical Statistics
+
+## Experience
+
+**Trustworthy AI Lab, UCLA**, March 2025 to present\
+Undergraduate Researcher, advised by Prof. Guang Cheng
+
+**Connected Social AI Lab, University of South Florida**, May 2026 to present\
+Undergraduate Researcher, advised by Prof. Seungbae Kim
+
+**AtaxiaV Research Group, Voice of Calling NPO**, June 2021 to present\
+Researcher
+
+**Voice of Calling NPO**, May 2019 to present\
+Co-Founder and President (2019 to 2023), Chief Research Officer (2024 to present)

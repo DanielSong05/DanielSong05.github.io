@@ -1,0 +1,57 @@
+---
+title: "Research"
+toc: true
+toc-title: "On this page"
+---
+
+## Confidence estimation for clinical text-to-SQL agents
+
+[Trustworthy AI Lab, UCLA, with Prof. Guang Cheng. March 2025 to present.]{.meta}
+
+An LLM agent that answers questions over clinical records by writing SQL has no built-in way to tell a user which of its answers to trust. I fine-tuned a small classifier (DistilBERT) to read the agent's reasoning, code, and query results while it works and predict whether its final answer will be correct. When the calibrated confidence falls below a threshold set by the cost of a wrong answer, the system refuses the question, halts the run, or withholds the answer.
+
+Withholding low-confidence answers tripled the EHRSQL Reliability Score (from +0.08 to +0.24) and raised the accuracy of delivered answers from 54% to 69%, and halting runs that were headed for a wrong answer cut 13 to 28% of agent steps. I evaluated the method on five open- and closed-source agents. I'm the first author of the paper, which was accepted to the NeurIPS 2026 Workshop on Resource-Aware Agentic AI (RAAAI).
+
+[Read the paper on arXiv](https://arxiv.org/abs/2610.04156)
+
+## Adversarial robustness of LLMs and agents
+
+[Trustworthy AI Lab, UCLA, with Prof. Guang Cheng.]{.meta}
+
+I built controlled benchmarks of attacks on LLMs and LLM agents. One covers multi-turn jailbreaks (Crescendo, MHJ, CoSafe), scored on success, severity, and cost. The other covers agent attacks that split a harmful goal into harmless-looking sub-tasks or pass it through the agent's own tool outputs, and current defenses failed to detect these. I presented the agent benchmark at [UCLA Undergraduate Research Week 2026](https://www.ugeducation.ucla.edu/events/undergraduate-research-week-2026/).
+
+## Baselines and evaluation for synthetic patient records
+
+[Connected Social AI Lab, University of South Florida, with Prof. Seungbae Kim. May 2026 to present.]{.meta}
+
+The lab is building a world model of electronic health records (EHRs): given a patient's history and a changed treatment at a given time, it generates the distribution over the patient's future states. I work on the baselines and the evaluation. I adapted state-of-the-art synthetic EHR generators to the 6,739-patient EHRSHOT cohort and evaluated each one on a common set of metrics, which sets the baselines the lab's model has to beat.
+
+I also designed that metric suite. It covers fidelity, structure, privacy, and detectability, and scores each against a band bootstrapped from real data. One finding from it is that marginal fidelity alone can't separate a generator with no structure from real data.
+
+## Quantitative assessment of ataxia
+
+[AtaxiaV Research Group, Voice of Calling NPO. June 2021 to present.]{.meta}
+
+Cerebellar ataxia is a movement disorder that clinicians rate in person using the Scale for the Assessment and Rating of Ataxia (SARA). [Our group](https://ataxiav.com/) builds tools that take those measurements from consumer devices.
+
+- *AtaxiaV* is a cloud-based quantitative assessment and treatment system for ataxia. We presented it at ICAR 2022, and it won the 2022 Congressional App Challenge in California's 36th district.
+- *SARA-Q* digitizes the upper-limb SARA tasks on a touchscreen and scores motor coordination from the drawn trajectories. We presented it at ICAR 2024, and it was a top-five finalist for the MIT Solve Amgen Prize.
+- [*CeMoQu*](https://cemoqu.com), which I lead, is a web platform that turns SARA tasks (nose-finger, finger chase, sitting, speech) into camera- and audio-based tests a patient can repeat at home. I was first author on its ICEAS 2026 abstract.
+
+## Publications
+
+### Workshop papers
+
+**Mincheol Daniel Song**, Joshua Ward, Jake Jung, and Guang Cheng. *Trajectory-Derived Confidence for Reliable, Resource-Aware Clinical Text-to-SQL Agents.* NeurIPS 2026 Workshop on Resource-Aware Agentic AI (RAAAI). [arXiv:2610.04156](https://arxiv.org/abs/2610.04156)
+
+### Conference abstracts
+
+**Mincheol Song**, Ethan Lee, Jung-Jae Yoon, Aidan Han, Joey Kim, Seoyoon Hong, and Chuyeon Lee. *CeMoQu: A Multimodal Platform for Accessible and Quantitative Assessment of Ataxia.* International Conference on Energy, Aquatech and Sustainability (ICEAS 2026), Seoul, Republic of Korea. [Abstract, p. 91](https://drive.google.com/file/d/177ayf7DZokqFr493AkOn4CG5otxZF9ZR/view)
+
+Chuyeon Lee, **Mincheol Song**, Joey Kim, Hyunmyung Jang, Alex Lee, Eric Lee, and Jaeshin Kim. *Development of SARA-Q: An Automated Assessment System Based on SARA for Enhanced Precision in Evaluating Motor Coordination.* Poster, International Congress for Ataxia Research (ICAR 2024), London, UK. [Abstract, p. 141](https://www.curefa.org/wp-content/uploads/2025/04/ICAR-2024-abstract-book-final.pdf)
+
+Chuyeon Lee, Jiyoung Rhee, Heriel Ayo, Sean Kim, Nathan Kang, Eva Choi, Taeyeon Paik, Serena Nam, Roy Park, Yunju Song, and **Mincheol Song**. *A Case Study of the Future of Tanzania Project by Voice of Calling NPO and E3Empower Africa.* Oral presentation, 14th International Conference on Appropriate Technology (ICAT 2023), Seoul, Republic of Korea. [Abstract, p. 54](https://drive.google.com/file/d/1Y2pZhkV4YsmofB0N7XEL6etseQpXgkAY/view)
+
+Donggun Kwak, **Mincheol Song**, Hemosoo Woo, and Chuyeon Lee. *AtaxiaV: A 3D-Environment Based System that Provides Quantitative Diagnosis and Treatment for Patients with Ataxia.* Poster, International Congress for Ataxia Research (ICAR 2022), Dallas, TX. [Abstract, p. 261](https://www.curefa.org/wp-content/uploads/2024/03/2022_ICAR_AbstractBook-1.pdf)
+
+Jaden Chung, **Mincheol Song**, Hannah Moon, Samuel Nam, and Hemosoo Woo. *neBook: Two-sided Service Audio Ebook Platform.* 12th International Conference on Appropriate Technology (ICAT 2021), Republic of Korea. [Abstract, p. 114](http://www.appropriate.or.kr/icat2021/download/ICAT2021_Abstract_Book.pdf)
