@@ -6,7 +6,7 @@ toc-title: "On this page"
 
 ## Confidence estimation for clinical text-to-SQL agents
 
-[Trustworthy AI Lab, UCLA, with Prof. Guang Cheng. March 2025 to present.]{.meta}
+[[Trisymbiont Research Group](https://trisymbiont-lab.github.io/), Trustworthy AI Lab, UCLA, with Prof. Guang Cheng. March 2025 to present.]{.meta}
 
 An LLM agent that answers questions over clinical records by writing SQL has no built-in way to tell a user which of its answers to trust. I fine-tuned a small classifier (ModernBERT) to read the agent's reasoning, code, and query results while it works and predict whether its final answer will be correct. When the calibrated confidence falls below a threshold set by the cost of a wrong answer, the system refuses the question, halts the run, or withholds the answer.
 
